@@ -310,7 +310,7 @@ ondewo_release: spc ## Release with credentials from devops-accounts repo
 	else \
 		trap 'rm -rf $(DEVOPS_ACCOUNT_GIT)' EXIT; \
 		rm -rf $(DEVOPS_ACCOUNT_GIT); \
-		git clone -q git@bitbucket.org:ondewo/$(DEVOPS_ACCOUNT_GIT).git $(DEVOPS_ACCOUNT_GIT); \
+		git clone -q git@ssh.bitbucket.org:ondewo/$(DEVOPS_ACCOUNT_GIT).git $(DEVOPS_ACCOUNT_GIT); \
 		accounts=$(DEVOPS_ACCOUNT_GIT); \
 	fi; \
 	set -a; \
