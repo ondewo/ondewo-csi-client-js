@@ -2,6 +2,14 @@
 
 *****************
 
+## Release ONDEWO CSI Js Client 5.10.0
+
+### Improvements
+
+* Tracking API Version [5.10.0](https://github.com/ondewo/ondewo-csi-api/releases/tag/5.10.0) ( [Documentation](https://ondewo.github.io/ondewo-csi-api/) )
+
+*****************
+
 ## Release ONDEWO CSI Js Client 5.9.2
 
 ### New Features
